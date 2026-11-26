@@ -1,0 +1,2 @@
+# Private view templates: never serve these files directly over HTTP.
+Require all denied

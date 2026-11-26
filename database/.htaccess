@@ -1,0 +1,2 @@
+# Private database scripts: never serve these files directly over HTTP.
+Require all denied

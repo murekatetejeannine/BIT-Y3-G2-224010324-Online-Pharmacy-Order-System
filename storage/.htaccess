@@ -1,0 +1,2 @@
+# Private storage: uploads and logs are served only through authorized PHP.
+Require all denied

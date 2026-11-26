@@ -1,0 +1,2 @@
+# Private application folder: never serve these files directly over HTTP.
+Require all denied
